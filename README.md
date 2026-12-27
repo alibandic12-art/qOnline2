@@ -128,7 +128,7 @@ Today's slots then stay available until 23:00. Remove the line, or set it to `fa
 
 ## Deployment
 
-The live site runs on free hosting : the React build is served by Laravel from one domain. This is suitable for demos only, not for real patient data.
+The live site runs on free hosting: the React build is served by Laravel from one domain. This is suitable for demos only, not for real patient data.
 
 ## Author
 
